@@ -9,11 +9,11 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-carbon-forge-sincerely
 
 ## The line
 
-> Sorry, the cup was parked in my sunbeam, the keyboard was warm, and the coffee clearly preferred my side of the desk anyway.
+> I apologise for the coffee on your keyboard, but you left the cup on the edge of my territory and gravity simply did its job.
 
-124 characters — inside the 1–200 gate, in the 55–80% sweet spot for one-liners.
+125 characters — inside the 1–200 gate, in the 55–80% sweet spot for one-liners.
 
-Why this line: first person, one concrete cat detail (the sunbeam — plus the warm keyboard), the spill blamed on the cup and the coffee's own preference, and the joke lands in the last few words.
+Why this line: first person, explicit apology that takes no real blame, one concrete cat detail (the edge of my territory), the spill blamed on the human and gravity, and the joke lands in the last few words ("gravity simply did its job").
 
 ## How it works
 
