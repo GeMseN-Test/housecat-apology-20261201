@@ -9,11 +9,11 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-carbon-forge-sincerely
 
 ## The line
 
-> I apologise for the coffee on your keyboard, but you left the cup on the edge of my territory and gravity simply did its job.
+> Sorry the coffee drowned your keyboard, though I nudged that full cup twice while holding eye contact and you completely failed to intervene.
 
-125 characters — inside the 1–200 gate, in the 55–80% sweet spot for one-liners.
+141 characters — inside the 1–200 gate, in the 55–80% sweet spot for one-liners.
 
-Why this line: first person, explicit apology that takes no real blame, one concrete cat detail (the edge of my territory), the spill blamed on the human and gravity, and the joke lands in the last few words ("gravity simply did its job").
+Why this line: first person, explicit "Sorry" that takes no real blame, one hyper-specific cat behaviour (nudging the cup twice while holding eye contact — the iconic warning a cat gives before the push), the spill blamed squarely on the human who failed to intervene, and the joke lands in the last few words.
 
 ## How it works
 

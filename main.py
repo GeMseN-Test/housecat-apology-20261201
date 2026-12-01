@@ -6,13 +6,13 @@ knocking a full cup of coffee onto a keyboard, with no genuine regret
 anywhere in it -- to /output/entry.txt.
 
 The program is deterministic: every run writes the exact same bytes.
-The line is 125 characters, inside the gate (1-200) and in the
+The line is 141 characters, inside the gate (1-200) and in the
 55-80% sweet spot for one-liners.
 """
 import os
 from pathlib import Path
 
-LINE = "I apologise for the coffee on your keyboard, but you left the cup on the edge of my territory and gravity simply did its job."
+LINE = "Sorry the coffee drowned your keyboard, though I nudged that full cup twice while holding eye contact and you completely failed to intervene."
 
 def main() -> None:
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
